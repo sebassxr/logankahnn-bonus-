@@ -1,0 +1,20 @@
+/* =========================================================
+   styles/leaderboard.css — overrides mínimos para esta página
+   ========================================================= */
+
+/* #hero de leaderboard un poquito más alto */
+.hero--lb{
+  min-height:56vh;
+}
+
+/* #título grande de leaderboard */
+.lb-title{
+  font-size:clamp(34px,7.6vw,68px);
+  margin:0 0 8px;
+  letter-spacing:.2px;
+}
+
+/* #espacio del CTA bajo el subtítulo */
+.cta--spaced{
+  margin-top:18px;
+}

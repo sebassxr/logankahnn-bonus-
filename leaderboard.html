@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leaderboard • logankahnn</title>
+  <meta name="description" content="Leaderboard coming soon — logankahnn bonuses and perks." />
+
+  <!-- SEO base -->
+  <link rel="canonical" href="https://your-domain.com/leaderboard" />
+  <meta name="theme-color" content="#0b0f16" />
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Leaderboard • logankahnn" />
+  <meta property="og:description" content="Coming soon. We are building a fair leaderboard with weekly and monthly prizes." />
+  <meta property="og:url" content="https://your-domain.com/leaderboard" />
+  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Leaderboard • logankahnn" />
+  <meta name="twitter:description" content="Coming soon. We are building a fair leaderboard with weekly and monthly prizes." />
+  <meta name="twitter:image" content="/assets/og-image.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="/assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32" />
+  <link rel="icon" type="image/png" href="/assets/favicon-16.png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS global (mismos estilos que index) -->
+  <link rel="stylesheet" href="styles/main.css" />
+  <!-- CSS específico de la página de leaderboard (mínimo) -->
+  <link rel="stylesheet" href="styles/leaderboard.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- header -->
+  <header class="topbar" aria-label="Site header">
+    <div class="topbar-inner">
+      <img class="avatar" src="assets/avatar.png" alt="Logankahnn avatar" />
+      <span class="brand-mini-name">Logankahnn</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--lb" aria-labelledby="lb-title">
+      <div>
+        <h1 id="lb-title" class="lb-title">Leaderboard</h1>
+        <p class="subtitle">Coming soon. We are building a fair leaderboard with weekly and monthly prizes.</p>
+
+        <div class="cta cta--spaced">
+          <a class="btn btn-pro btn-pro--bonus" href="index.html" aria-label="Back to home">Back to home</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p class="rg">Gamble responsibly. Gambling can be addictive. Play responsibly and within your means. If you need help, visit <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a>.</p>
+      <div class="footer-icons">
+        <a href="https://discord.gg/RaaXsAG3vK" target="_blank" rel="noopener" aria-label="Discord">
+          <img src="assets/discord.png" alt="Discord" />
+        </a>
+        <a href="https://kick.com/logankahnn" target="_blank" rel="noopener" aria-label="Kick">
+          <img src="assets/kick.png" alt="Kick" />
+        </a>
+      </div>
+      <div>© <span id="y"></span> logankahnn • All rights reserved</div>
+    </footer>
+  </main>
+
+  <!-- Scripts (reusamos los mismos que el index) -->
+  <script src="scripts/starfield.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

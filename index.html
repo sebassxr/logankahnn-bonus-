@@ -1,0 +1,133 @@
+<!-- /index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>logankahnn-bonus</title>
+  <meta name="description" content="Access the best benefits and bonuses with code Logan." />
+
+  <!-- SEO base -->
+  <link rel="canonical" href="https://your-domain.com/" />
+  <meta name="theme-color" content="#0b0f16" />
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Fondo animado de estrellas (suave) -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- #header: barra superior con avatar + nombre -->
+  <header class="topbar topbar--big" aria-label="Site header">
+    <div class="topbar-inner">
+      <img class="avatar" src="assets/avatar.png" alt="Logankahnn avatar" />
+      <span class="brand-mini-name">Logankahnn</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- #hero: título grande + subtítulo + accesos -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <!-- #logo/naming principal -->
+        <h1 id="hero-title" class="brand-title" aria-label="logankahnn-bonus">
+          <span class="name">logankahnn</span><span class="dash">-</span><span class="bonus">bonus</span>
+        </h1>
+
+        <!-- #tagline -->
+        <p class="subtitle">
+          Access the best benefits and bonuses with code <strong>Logan</strong>.
+        </p>
+
+        <!-- #socials compactas (solo íconos) -->
+        <div class="socials-compact" aria-label="Official profiles">
+          <a class="s-icon" href="https://kick.com/logankahnn" target="_blank" rel="noopener" aria-label="Kick">
+            <img src="assets/kick.png" alt="Kick" />
+          </a>
+          <a class="s-icon" href="https://discord.gg/RaaXsAG3vK" target="_blank" rel="noopener" aria-label="Discord">
+            <img src="assets/discord.png" alt="Discord" />
+          </a>
+        </div>
+
+        <!-- #cta principal -->
+        <div class="cta" style="margin-top:14px">
+          <a class="btn btn-pro btn-pro--bonus" href="leaderboard.html" aria-label="View leaderboard">
+            View leaderboard
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- #sponsors: bloque de deals/cards -->
+    <section id="sponsors" class="section">
+      <h2>Sponsors</h2>
+
+      <!-- #card rainbet (si agrego más sponsors, duplico esta card) -->
+      <article class="card">
+        <div class="deal-head">
+          <div class="deal-title">RAINBET<span class="tld">.COM</span></div>
+          <div class="deal-divider"></div>
+        </div>
+
+        <h3>Benefits</h3>
+        <ul class="benefit">
+          <li>20% rakeback boost</li>
+          <li>Up to 70% back in rewards</li>
+          <li>Tips on stream</li>
+        </ul>
+
+        <!-- #cta de sponsor -->
+        <div class="cta">
+          <a
+            class="btn btn-pro btn-pro--bonus"
+            href="https://rainbet.com/?r=Logan"
+            target="_blank"
+            rel="noopener"
+            aria-label="Claim bonus on Rainbet with code Logan"
+          >
+            Claim bonus
+          </a>
+        </div>
+
+        <!-- #referral code (texto centrado, sin “pill”) -->
+        <p class="ref-block" aria-label="Referral code">
+          <span class="ref-label">Referral code:</span>
+          <span class="ref-chip">LOGAN</span>
+        </p>
+      </article>
+    </section>
+
+    <!-- #footer -->
+    <footer>
+      <p class="rg">
+        Gamble responsibly. Gambling can be addictive. Play responsibly and within your means.
+        If you need help, visit
+        <a href="https://www.begambleaware.org" target="_blank" rel="noopener">BeGambleAware.org</a>.
+      </p>
+
+      <div class="footer-icons">
+        <a href="https://discord.gg/RaaXsAG3vK" target="_blank" rel="noopener" aria-label="Discord">
+          <img src="assets/discord.png" alt="Discord" />
+        </a>
+        <a href="https://kick.com/logankahnn" target="_blank" rel="noopener" aria-label="Kick">
+          <img src="assets/kick.png" alt="Kick" />
+        </a>
+      </div>
+
+      <div>© <span id="y"></span> logankahnn • All rights reserved</div>
+    </footer>
+  </main>
+
+  <!-- Scripts -->
+  <script src="scripts/starfield.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
